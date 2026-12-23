@@ -50,13 +50,12 @@ If you try Cosmos Reader, I'd genuinely appreciate hearing about your experience
 
 ## About the Developer
 
-I'm a very beginner developer, and Cosmos Reader is just one of my personal learning project.
+I'm a very beginner developer, and Cosmos Reader is just one of my personal learning project.<img width="1920" height="1080" alt="5" src="https://github.com/user-attachments/assets/6ea07106-8b35-4c02-a0f2-c8c87fd571f3" /><img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/a114e179-14a2-42cb-a128-0ba4efc2b887" />
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/5548d73e-c2cb-408c-ae6c-b64ccf68ff43" />
+<img width="1918" height="1079" alt="6" src="https://github.com/user-attachments/assets/335094ec-c8ba-4086-bb70-f6a65eeaab06" />
+<img width="1919" height="1080" alt="4" src="https://github.com/user-attachments/assets/48f437cb-75a8-411e-b664-5c673e85ed5a" />
+<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/281fd152-6ed2-4134-8579-462446b01eb0" />
 
-I'm still learning Rust, Iced, and desktop application development as I work on this project. A lot of things here are totally experimental, and I'm figuring things out along the way.
-
-This is my first serious attempt at building a desktop application of this kind, so the code and design might not always be perfect.
-
-I'm sharing the project publicly because I wanna receive feedback,bugs to improve my work.
 
 If you find something inefficient, have suggestions on ui, or spot a mistake, please feel free to let me know. I'm here to learn aferall!
 
